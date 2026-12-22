@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayyan Engineering & Mold Maker</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #17191c;
+            color: white;
+        }
+
+        header {
+            background: #101214;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #ff8c00;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ff8c00;
+        }
+
+        .hero {
+            height: 550px;
+            background:
+            linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+            url("https://www.nastrojarnakalus.cz/assets/img/dist/vyroba-forem-vyroba-1200w.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 8%;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #ff8c00;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 600px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            background: #ff8c00;
+            color: white;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #ff8c00;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .services {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 35px;
+        }
+
+        .service {
+            background: #25292e;
+            padding: 30px;
+            width: 250px;
+            border-radius: 8px;
+            border-bottom: 4px solid #ff8c00;
+        }
+
+        .service h3 {
+            margin-bottom: 15px;
+            color: #ff8c00;
+        }
+
+        footer {
+            background: #101214;
+            text-align: center;
+            padding: 25px;
+            color: #aaa;
+        }
+
+        @media(max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 7px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RAYYAN ENGINEERING</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="lathe-machine.html">Lathe Machine</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Precision in Every <span>Creation</span></h1>
+
+        <p>
+            Welcome to Rayyan Engineering & Mold Maker.
+            We specialize in professional mold making,
+            die manufacturing, precision machining
+            and lathe machine work.
+        </p>
+
+        <a href="services.html" class="btn">Explore Our Services</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Our Engineering Services</h2>
+
+    <p>Quality workmanship and precision engineering solutions.</p>
+
+    <div class="services">
+
+        <div class="service">
+            <h3>Mold Making</h3>
+            <p>Professional mold design, manufacturing and finishing.</p>
+        </div>
+
+        <div class="service">
+            <h3>Die Making</h3>
+            <p>Precision dies and customized industrial tooling.</p>
+        </div>
+
+        <div class="service">
+            <h3>Lathe Machine</h3>
+            <p>Accurate turning, shaping and metal machining.</p>
+        </div>
+
+        <div class="service">
+            <h3>Precision Machining</h3>
+            <p>Quality machining for different industrial requirements.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Rayyan Engineering & Mold Maker. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
